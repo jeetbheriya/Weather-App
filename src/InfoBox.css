@@ -1,0 +1,120 @@
+/* InfoBox.css - Enhanced for Interactive Weather Theme (No JSX Changes Required) */
+.InfoBox {
+  text-align: center;
+  background: linear-gradient(135deg, #E0F6FF 0%, #B3E5FC 100%); /* Light sky gradient */
+  padding: 30px;
+  border-radius: 20px;
+  border: 2px solid #4682B4;
+  box-shadow: 0 0 25px rgba(70, 130, 180, 0.3);
+  margin: 20px auto;
+  max-width: 400px;
+  animation: fadeInUp 0.6s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.InfoBox h1 {
+  color: #4682B4 !important;
+  font-family: 'Arial', sans-serif !important;
+  font-size: 2em !important;
+  margin-bottom: 20px !important;
+  text-shadow: 0 0 5px rgba(70, 130, 180, 0.3) !important;
+}
+
+.cardContainer {
+  display: flex;
+  justify-content: center;
+}
+
+/* Target MUI Card overrides */
+.cardContainer .MuiCard-root {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.9), rgba(224, 246, 255, 0.8)) !important;
+  border-radius: 15px !important;
+  box-shadow: 0 8px 32px rgba(70, 130, 180, 0.2) !important;
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94) !important;
+  overflow: visible !important;
+  position: relative !important;
+  max-width: 345px !important;
+}
+
+.cardContainer .MuiCard-root::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(70, 130, 180, 0.1), transparent);
+  transition: left 0.5s;
+  z-index: 1;
+}
+
+.cardContainer .MuiCard-root:hover::before {
+  left: 100%;
+}
+
+.cardContainer .MuiCard-root:hover {
+  transform: translateY(-10px) scale(1.02) !important;
+  box-shadow: 0 15px 40px rgba(255, 107, 107, 0.3) !important;
+  border: 2px solid #FF6B6B !important;
+}
+
+/* Target MUI CardMedia overrides */
+.cardContainer .MuiCardMedia-root {
+  height: 140px !important;
+  border-radius: 15px 15px 0 0 !important;
+  transition: transform 0.3s ease !important;
+}
+
+.cardContainer .MuiCard-root:hover .MuiCardMedia-root {
+  transform: scale(1.05) !important;
+}
+
+/* Target MUI CardContent overrides */
+.cardContainer .MuiCardContent-root {
+  padding: 20px !important;
+}
+
+/* Target MUI Typography h5 overrides */
+.cardContainer .MuiTypography-h5 {
+  color: #4682B4 !important;
+  font-weight: 700 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  margin-bottom: 10px !important;
+}
+
+/* Target MUI Icons overrides */
+.cardContainer .MuiSvgIcon-root {
+  font-size: 2em !important;
+  animation: iconPulse 2s ease-in-out infinite alternate !important;
+}
+
+@keyframes iconPulse {
+  from { transform: scale(1); opacity: 0.8; }
+  to { transform: scale(1.1); opacity: 1; }
+}
+
+/* Target MUI Typography body2 overrides */
+.cardContainer .MuiTypography-body2 {
+  color: #666 !important;
+  font-size: 14px !important;
+  line-height: 1.6 !important;
+}
+
+.cardContainer .MuiTypography-body2 div {
+  margin-bottom: 5px !important;
+  font-weight: 500 !important;
+  color: #4682B4 !important;
+}

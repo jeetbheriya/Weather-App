@@ -1,0 +1,100 @@
+/* SearchBox.css - Enhanced for Interactive Weather Theme (No JSX Changes Required) */
+.SearchBox {
+  text-align: center;
+  margin-bottom: 25px;
+  background: linear-gradient(135deg, #87CEEB 0%, #98FB98 100%); /* Sky blue to light green gradient */
+  padding: 30px;
+  border-radius: 20px;
+  border: 2px solid #4682B4; /* Steel blue border */
+  box-shadow: 0 0 20px rgba(70, 130, 180, 0.3);
+  transition: all 0.3s ease;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.SearchBox:hover {
+  box-shadow: 0 0 30px rgba(70, 130, 180, 0.5);
+  transform: scale(1.02);
+}
+
+.SearchBox form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Target MUI TextField overrides */
+.SearchBox .MuiTextField-root {
+  width: 80% !important;
+  max-width: 300px !important;
+}
+
+.SearchBox .MuiOutlinedInput-root {
+  border-radius: 25px !important;
+  background: rgba(255, 255, 255, 0.9) !important;
+  transition: all 0.3s ease !important;
+}
+
+.SearchBox .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+  box-shadow: 0 0 10px rgba(70, 130, 180, 0.4) !important;
+  border-color: #4682B4 !important;
+}
+
+.SearchBox .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: #FF6B6B !important;
+  box-shadow: 0 0 15px rgba(255, 107, 107, 0.5) !important;
+}
+
+.SearchBox .MuiInputLabel-root {
+  color: #4682B4 !important;
+  font-weight: 600 !important;
+}
+
+.SearchBox .MuiInputLabel-root.Mui-focused {
+  color: #FF6B6B !important;
+}
+
+/* Target MUI Button overrides */
+.SearchBox .MuiButton-contained {
+  background: linear-gradient(45deg, #4682B4, #87CEEB) !important;
+  border-radius: 25px !important;
+  padding: 12px 30px !important;
+  font-size: 16px !important;
+  font-weight: bold !important;
+  color: #ffffff !important;
+  text-transform: none !important;
+  transition: all 0.3s ease !important;
+  box-shadow: 0 4px 15px rgba(70, 130, 180, 0.2) !important;
+  min-width: 120px !important;
+  margin-top: 10px !important;
+}
+
+.SearchBox .MuiButton-contained:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 20px rgba(255, 107, 107, 0.4) !important;
+  background: linear-gradient(45deg, #FF6B6B, #FFA500) !important;
+}
+
+.SearchBox p {
+  color: #FF6B6B !important;
+  font-weight: 500 !important;
+  margin-top: 10px !important;
+  animation: shake 0.5s ease-in-out !important;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  75% { transform: translateX(5px); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .SearchBox {
+    padding: 20px;
+  }
+  .SearchBox .MuiTextField-root {
+    width: 90% !important;
+  }
+}
